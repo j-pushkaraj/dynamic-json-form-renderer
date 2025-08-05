@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ main_title }}</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f7fa;
+            color: #2c3e50;
+            margin: 40px;
+            line-height: 1.8;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            font-size: 32px;
+            margin-bottom: 40px;
+            border-bottom: 3px solid #2c3e50;
+            padding-bottom: 10px;
+        }
+
+        .section {
+            background-color: #ffffff;
+            border-radius: 12px;
+            padding: 25px 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+            transition: all 0.3s ease-in-out;
+        }
+
+        .section:hover {
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+        }
+
+        .section-title {
+            font-size: 22px;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 20px;
+            border-left: 5px solid #2c3e50;
+            padding-left: 15px;
+        }
+
+        .field {
+            display: flex;
+            flex-wrap: wrap;
+            margin: 10px 0;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .label {
+            width: 220px;
+            font-weight: 500;
+            color: #2c3e50;
+        }
+
+        .value {
+            flex: 1;
+            color: #34495e;
+        }
+    </style>
+</head>
+<body>
+    <h1>{{ main_title }}</h1>
+
+    {% for section in sections %}
+        <div class="section">
+            <div class="section-title">{{ section.title }}</div>
+            {% for label, value in section.fields %}
+                <div class="field">
+                    <span class="label">{{ label }}:</span>
+                    <span class="value">{{ value }}</span>
+                </div>
+            {% endfor %}
+        </div>
+    {% endfor %}
+</body>
+</html>

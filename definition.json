@@ -1,0 +1,36 @@
+[
+  {
+    "title": "Customer Information Summary",
+    "components": [
+      {
+        "type": "panel",
+        "title": "Personal Information",
+        "components": [
+          { "key": "personal.firstName", "label": "First Name" },
+          { "key": "personal.lastName", "label": "Last Name" },
+          { "key": "personal.dob", "label": "Date of Birth" }
+        ]
+      },
+      {
+        "type": "panel",
+        "title": "Contact Details",
+        "components": [
+          { "key": "contact.email", "label": "Email Address" },
+          { "key": "contact.phone", "label": "Phone Number" },
+          { "key": "contact.address.street", "label": "Street" },
+          { "key": "contact.address.city", "label": "City" },
+          { "key": "contact.address.zip", "label": "ZIP Code" },
+          { "key": "contact.address.country", "label": "Country" }
+        ]
+      },
+      {
+        "type": "panel",
+        "title": "Preferences",
+        "components": [
+          { "key": "preferences.newsletter", "label": "Subscribed to Newsletter" },
+          { "key": "preferences.contactMethod", "label": "Preferred Contact Method" }
+        ]
+      }
+    ]
+  }
+]

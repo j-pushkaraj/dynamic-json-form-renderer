@@ -1,0 +1,21 @@
+{
+  "personal": {
+    "firstName": "Akashay",
+    "lastName": "Kumar",
+    "dob": "1995-08-12"
+  },
+  "contact": {
+    "email": "Akashay.kumar@example.com",
+    "phone": "+91-9876543210",
+    "address": {
+      "street": "221B Baker Street",
+      "city": "Mumbai",
+      "zip": "400001",
+      "country": "India"
+    }
+  },
+  "preferences": {
+    "newsletter": "Yes",
+    "contactMethod": "Email"
+  }
+}
