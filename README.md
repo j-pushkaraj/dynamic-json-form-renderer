@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:164e63,50:0891b2,100:2dd4bf&height=210&section=header&text=JSON%20Form%20Renderer&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Schema-Driven%20Nested%20JSON%20to%20Styled%20HTML%20%26%20PDF%20Engine&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="Dynamic JSON Form Renderer Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:164e63,50:0891b2,100:2dd4bf&height=210&section=header&text=JSON%20Form%20Renderer&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Schema-Driven%20Nested%20JSON%20to%20Styled%20HTML%20and%20PDF%20Engine&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="Dynamic JSON Form Renderer Banner" />
 
 <br />
 
