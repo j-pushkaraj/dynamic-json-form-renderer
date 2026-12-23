@@ -1,24 +1,24 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:164e63,50:0891b2,100:2dd4bf&height=210&section=header&text=JSON%20Form%20Renderer&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Schema-Driven%20Nested%20JSON%20to%20Styled%20HTML%20and%20PDF%20Engine&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="Dynamic JSON Form Renderer Banner" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:090a0f,55:111827,100:1e293b&height=175&section=header&text=JSON%20Form%20Renderer&fontSize=38&fontColor=f8fafc&fontAlignY=42&desc=Schema-Driven%20Nested%20JSON%20to%20Styled%20HTML%20and%20PDF%20Engine&descColor=94a3b8&descAlignY=66&descSize=15&animation=fadeIn" width="100%" alt="Dynamic JSON Form Renderer Banner" />
 
 <br />
 
 <!-- Tech Stack Badges -->
 <p>
-  <img src="https://img.shields.io/badge/Python-3.8+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Jinja2-Templating-B41717?style=for-the-badge&logo=jinja&logoColor=white" alt="Jinja2" />
-  <img src="https://img.shields.io/badge/WeasyPrint-PDF%20Generation-0891B2?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="WeasyPrint" />
-  <img src="https://img.shields.io/badge/JSON-Schema%20Driven-164E63?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
-  <img src="https://img.shields.io/badge/HTML5%20%26%20CSS3-Card%20Layout-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 & CSS3" />
+  <img src="https://img.shields.io/badge/Python-3.8+-1E293B?logo=python&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Python" />
+  <img src="https://img.shields.io/badge/Jinja2-Templating-1E293B?logo=jinja&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Jinja2" />
+  <img src="https://img.shields.io/badge/WeasyPrint-PDF%20Generation-1E293B?logo=adobeacrobatreader&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="WeasyPrint" />
+  <img src="https://img.shields.io/badge/JSON-Schema%20Driven-1E293B?logo=json&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="JSON" />
+  <img src="https://img.shields.io/badge/HTML5%20%26%20CSS3-Card%20Layout-1E293B?logo=html5&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="HTML5 & CSS3" />
 </p>
 
 <!-- GitHub Dynamic Badges -->
 <p>
-  <a href="https://github.com/j-pushkaraj/dynamic-json-form-renderer/stargazers"><img src="https://img.shields.io/github/stars/j-pushkaraj/dynamic-json-form-renderer?style=for-the-badge&color=0891b2&logo=github" alt="GitHub Stars" /></a>
-  <a href="https://github.com/j-pushkaraj/dynamic-json-form-renderer/network/members"><img src="https://img.shields.io/github/forks/j-pushkaraj/dynamic-json-form-renderer?style=for-the-badge&color=0e7490&logo=git" alt="GitHub Forks" /></a>
-  <img src="https://img.shields.io/github/repo-size/j-pushkaraj/dynamic-json-form-renderer?style=for-the-badge&color=14b8a6&logo=files&logoColor=white" alt="Repo Size" />
-  <img src="https://img.shields.io/github/last-commit/j-pushkaraj/dynamic-json-form-renderer?style=for-the-badge&color=164e63&logo=clockify&logoColor=white" alt="Last Commit" />
+  <a href="https://github.com/j-pushkaraj/dynamic-json-form-renderer/stargazers"><img src="https://img.shields.io/github/stars/j-pushkaraj/dynamic-json-form-renderer?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Stars" /></a>
+  <a href="https://github.com/j-pushkaraj/dynamic-json-form-renderer/network/members"><img src="https://img.shields.io/github/forks/j-pushkaraj/dynamic-json-form-renderer?logo=git&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Forks" /></a>
+  <img src="https://img.shields.io/github/repo-size/j-pushkaraj/dynamic-json-form-renderer?logo=files&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="Repo Size" />
+  <img src="https://img.shields.io/github/last-commit/j-pushkaraj/dynamic-json-form-renderer?logo=clockify&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="Last Commit" />
 </p>
 
 <!-- Quick Navigation -->
@@ -34,17 +34,21 @@
 
 </div>
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="overview"></a>
-## 📄 Executive Overview
+## Executive Overview
 
 **Dynamic JSON Form Renderer** is a zero-hardcoding Python document generation engine that transforms arbitrary, deeply nested form definitions (`definition.json`) and submission payloads (`data.json`) into clean, human-readable **HTML** (`output.html`) and print-ready **PDF** (`output.pdf`) reports. Powered by recursive JSON flattening, **Jinja2** templating, and **WeasyPrint**, it is purpose-built for generating customer dossiers, KYC forms, onboarding summaries, and structured reports where schemas evolve independently of code.
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="features"></a>
-## ✨ Key Features
+## Key Features
 
 | Capability | Description |
 | :--- | :--- |
@@ -55,10 +59,12 @@
 | 📑 **One-Step PDF Export** | Converts the rendered HTML artifact directly into a publication-ready `output.pdf` using **WeasyPrint**. |
 | 📦 **Ready-to-Run Sample Included** | Ships with a full *Customer Information Summary* dataset (`definition.json`, `data.json`) and pre-generated `output.html` / `output.pdf` previews. |
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="architecture"></a>
-## 🏗️ Rendering Pipeline
+## Rendering Pipeline
 
 ```mermaid
 flowchart LR
@@ -70,31 +76,35 @@ flowchart LR
     Jinja -->|Write UTF-8| OutHTML["output.html (Styled Card Report)"]
     OutHTML -->|WeasyPrint HTML().write_pdf()| OutPDF["output.pdf (Print-Ready Document)"]
 
-    style Def fill:#164e63,stroke:#2dd4bf,stroke-width:2px,color:#ffffff
-    style Data fill:#164e63,stroke:#2dd4bf,stroke-width:2px,color:#ffffff
-    style Flattener fill:#0e7490,stroke:#5eead4,stroke-width:2px,color:#ffffff
-    style Parser fill:#0891b2,stroke:#99f6e4,stroke-width:2px,color:#ffffff
-    style Jinja fill:#0f766e,stroke:#2dd4bf,stroke-width:2px,color:#ffffff
-    style OutHTML fill:#1e293b,stroke:#2dd4bf,stroke-width:2px,color:#f8fafc
-    style OutPDF fill:#042f2e,stroke:#5eead4,stroke-width:2px,color:#ffffff
+    style Def fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
+    style Data fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
+    style Flattener fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
+    style Parser fill:#0b1120,stroke:#38bdf8,stroke-width:1.5px,color:#f8fafc
+    style Jinja fill:#171c2b,stroke:#a5b4fc,stroke-width:1.5px,color:#f8fafc
+    style OutHTML fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
+    style OutPDF fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
 ```
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="tech-stack"></a>
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer | Technology | Purpose |
 | :--- | :--- | :--- |
-| **Core Runtime** | ![Python](https://img.shields.io/badge/Python_3-3776AB?style=flat-square&logo=python&logoColor=white) | Recursive JSON parsing, dot-path flattening, and orchestration (`script.py`) |
-| **Templating** | ![Jinja2](https://img.shields.io/badge/Jinja2-B41717?style=flat-square&logo=jinja&logoColor=white) | Dynamic rendering of report title, panel sections, and field key-value rows |
-| **PDF Engine** | ![WeasyPrint](https://img.shields.io/badge/WeasyPrint-0891B2?style=flat-square&logo=adobeacrobatreader&logoColor=white) | CSS-accurate conversion from `output.html` to `output.pdf` |
-| **Markup & Styling** | ![HTML5](https://img.shields.io/badge/HTML5_&_CSS3-E34F26?style=flat-square&logo=html5&logoColor=white) | Card-based report layout (`template.html`) with flexbox field alignment |
+| **Core Runtime** | ![Python](https://img.shields.io/badge/Python_3-1E293B?logo=python&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Recursive JSON parsing, dot-path flattening, and orchestration (`script.py`) |
+| **Templating** | ![Jinja2](https://img.shields.io/badge/Jinja2-1E293B?logo=jinja&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Dynamic rendering of report title, panel sections, and field key-value rows |
+| **PDF Engine** | ![WeasyPrint](https://img.shields.io/badge/WeasyPrint-1E293B?logo=adobeacrobatreader&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | CSS-accurate conversion from `output.html` to `output.pdf` |
+| **Markup & Styling** | ![HTML5](https://img.shields.io/badge/HTML5_&_CSS3-1E293B?logo=html5&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Card-based report layout (`template.html`) with flexbox field alignment |
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="getting-started"></a>
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - **Python 3.8+**
@@ -133,10 +143,12 @@ render_html(
 )
 ```
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="json-schema"></a>
-## 🧩 Input JSON Schema Reference
+## Input JSON Schema Reference
 
 <details>
 <summary><b>📋 Sample <code>definition.json</code> (Form Structure & Labels)</b></summary>
@@ -200,10 +212,12 @@ render_html(
 
 </details>
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <a id="project-structure"></a>
-## 📁 Project Structure
+## Project Structure
 
 ```text
 dynamic-json-form-renderer/
@@ -216,14 +230,16 @@ dynamic-json-form-renderer/
 └── README.md          # Project documentation
 ```
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 <div align="center">
 
-### 👨‍💻 Author
+### Author
 
 Built with ❤️ by **[Pushkaraj Joshi](https://github.com/j-pushkaraj)**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:164e63,50:0891b2,100:2dd4bf&height=110&section=footer" width="100%" alt="Dynamic JSON Form Renderer Footer" />
+<img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/footer.svg" width="100%" alt="Dynamic JSON Form Renderer Footer" />
 
 </div>
